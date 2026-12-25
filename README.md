@@ -2,6 +2,10 @@
 
 Two small devices that send messages, drawings and light signals to each other over the internet. I built them for use in Amsterdam and Bonaire.
 
+| Standby screen | Menu | Switched off |
+|---|---|---|
+| ![Device with blinking eyes and a smile on its screen](images/standby-eyes.jpg) | ![Device showing its menu: Games, Messages, Clocks, Wi-Fi](images/menu.jpg) | ![Device with the screen off, showing the board, screen, LED and two buttons](images/device-off.jpg) |
+
 ## What they do
 
 - Send preset messages, drawings and light signals to the other device
